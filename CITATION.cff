@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the associated workshop paper."
+title: "PartialMap Ledger: When Mathematical Agents May Reuse Tool Receipts"
+type: article
+authors:
+  - family-names: Zhang
+    given-names: Gianna
+year: 2026
+conference:
+  name: "NeurIPS 2026 Workshop on Mathematical Reasoning and AI"
+url: "https://gzhangg.github.io/"
